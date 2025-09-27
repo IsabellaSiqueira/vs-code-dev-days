@@ -78,9 +78,16 @@ activities = {
 }
 
 
+
 @app.get("/")
 def root():
     return RedirectResponse(url="/static/index.html")
+
+
+# Rota para política de privacidade e termos de uso
+@app.get("/privacy")
+def privacy():
+    return RedirectResponse(url="/static/privacy.html")
 
 
 @app.get("/activities")
